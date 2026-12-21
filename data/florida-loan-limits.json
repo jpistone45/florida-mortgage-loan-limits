@@ -1,0 +1,3198 @@
+{
+  "metadata": {
+    "title": "Florida FHA and FHFA Conforming Loan Limits by County, CY2026 and CY2027",
+    "description": "Official HUD FHA forward mortgage limits and FHFA conforming loan limits for one- to four-unit properties in all 67 Florida counties, calendar years 2026 and 2027.",
+    "geography": "Florida (state FIPS 12), 67 counties",
+    "years": [
+      2026,
+      2027
+    ],
+    "currency": "USD",
+    "retrieved": "2026-12-20",
+    "effective_dates": {
+      "2026": {
+        "fha": "FHA case numbers assigned on or after 2026-01-01",
+        "fhfa_conforming": "Loans acquired by Fannie Mae or Freddie Mac in calendar year 2026"
+      },
+      "2027": {
+        "fha": "FHA case numbers assigned on or after 2027-01-01",
+        "fhfa_conforming": "Loans acquired by Fannie Mae or Freddie Mac in calendar year 2027"
+      }
+    },
+    "national_figures": {
+      "2026": {
+        "fhfa_baseline_one_unit": 832750,
+        "fha_floor_one_unit": 541287
+      },
+      "2027": {
+        "fhfa_baseline_one_unit": 855400,
+        "fha_floor_one_unit": 556010
+      }
+    },
+    "sources": {
+      "hud_fha_forward_limits_2026": "https://apps.hud.gov/pub/chums/cy2026-forward-limits.txt",
+      "hud_fha_forward_limits_2027": "https://apps.hud.gov/pub/chums/cy2027-forward-limits.txt",
+      "hud_gse_limits_2026_crosscheck": "https://apps.hud.gov/pub/chums/cy2026-gse-limits.txt",
+      "hud_gse_limits_2027_crosscheck": "https://apps.hud.gov/pub/chums/cy2027-gse-limits.txt",
+      "hud_file_layouts": "https://apps.hud.gov/pub/chums/file_layouts.html",
+      "fhfa_county_loan_limits_2026_csv": "https://www.fhfa.gov/document/d/cll/fullcountyloanlimitlist2026_hera-based_final_flat.csv",
+      "fhfa_county_loan_limits_2027_csv": "https://www.fhfa.gov/document/d/cll/fullcountyloanlimitlist2027_hera-based_final_flat.csv",
+      "fhfa_conforming_loan_limit_page": "https://www.fhfa.gov/data/conforming-loan-limit",
+      "fhfa_2027_announcement": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
+      "hud_fha_mortgage_limits_lookup": "https://entp.hud.gov/idapp/html/hicostlook.cfm"
+    },
+    "license": "CC0-1.0 (the underlying figures are U.S. government works)",
+    "disclaimer": "Compiled for educational purposes from official HUD and FHFA files. Not affiliated with or endorsed by HUD, FHA, FHFA, Fannie Mae, Freddie Mac, VA, or any government agency. Confirm current limits with the official sources before relying on them."
+  },
+  "counties": [
+    {
+      "fips": "12001",
+      "state_fips": "12",
+      "county_fips": "001",
+      "county_name": "Alachua County",
+      "cbsa_code": "23540",
+      "area_name_by_year": {
+        "2026": "GAINESVILLE, FL",
+        "2027": "GAINESVILLE, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12003",
+      "state_fips": "12",
+      "county_fips": "003",
+      "county_name": "Baker County",
+      "cbsa_code": "27260",
+      "area_name_by_year": {
+        "2026": "JACKSONVILLE, FL",
+        "2027": "JACKSONVILLE, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 580750,
+          "2_unit": 743450,
+          "3_unit": 898700,
+          "4_unit": 1116850,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 580750,
+          "2_unit": 743450,
+          "3_unit": 898700,
+          "4_unit": 1116850,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      }
+    },
+    {
+      "fips": "12005",
+      "state_fips": "12",
+      "county_fips": "005",
+      "county_name": "Bay County",
+      "cbsa_code": "37460",
+      "area_name_by_year": {
+        "2026": "PANAMA CITY-PANAMA CITY BEACH, FL",
+        "2027": "PANAMA CITY-PANAMA CITY BEACH, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12007",
+      "state_fips": "12",
+      "county_fips": "007",
+      "county_name": "Bradford County",
+      "cbsa_code": "99999",
+      "area_name_by_year": {
+        "2026": "NON-METRO",
+        "2027": "NON-METRO"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12009",
+      "state_fips": "12",
+      "county_fips": "009",
+      "county_name": "Brevard County",
+      "cbsa_code": "37340",
+      "area_name_by_year": {
+        "2026": "PALM BAY-MELBOURNE-TITUSVILLE, FL",
+        "2027": "PALM BAY-MELBOURNE-TITUSVILLE, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12011",
+      "state_fips": "12",
+      "county_fips": "011",
+      "county_name": "Broward County",
+      "cbsa_code": "33100",
+      "area_name_by_year": {
+        "2026": "MIAMI-FORT LAUDERDALE-WEST PALM BEACH, FL",
+        "2027": "MIAMI-FORT LAUDERDALE-WEST PALM BEACH, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 667000,
+          "2_unit": 853900,
+          "3_unit": 1032150,
+          "4_unit": 1282700,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 672750,
+          "2_unit": 861250,
+          "3_unit": 1041050,
+          "4_unit": 1293750,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      }
+    },
+    {
+      "fips": "12013",
+      "state_fips": "12",
+      "county_fips": "013",
+      "county_name": "Calhoun County",
+      "cbsa_code": "99999",
+      "area_name_by_year": {
+        "2026": "NON-METRO",
+        "2027": "NON-METRO"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12015",
+      "state_fips": "12",
+      "county_fips": "015",
+      "county_name": "Charlotte County",
+      "cbsa_code": "39460",
+      "area_name_by_year": {
+        "2026": "PUNTA GORDA, FL",
+        "2027": "PUNTA GORDA, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12017",
+      "state_fips": "12",
+      "county_fips": "017",
+      "county_name": "Citrus County",
+      "cbsa_code": "26140",
+      "area_name_by_year": {
+        "2026": "HOMOSASSA SPRINGS, FL",
+        "2027": "HOMOSASSA SPRINGS, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12019",
+      "state_fips": "12",
+      "county_fips": "019",
+      "county_name": "Clay County",
+      "cbsa_code": "27260",
+      "area_name_by_year": {
+        "2026": "JACKSONVILLE, FL",
+        "2027": "JACKSONVILLE, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 580750,
+          "2_unit": 743450,
+          "3_unit": 898700,
+          "4_unit": 1116850,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 580750,
+          "2_unit": 743450,
+          "3_unit": 898700,
+          "4_unit": 1116850,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      }
+    },
+    {
+      "fips": "12021",
+      "state_fips": "12",
+      "county_fips": "021",
+      "county_name": "Collier County",
+      "cbsa_code": "34940",
+      "area_name_by_year": {
+        "2026": "NAPLES-MARCO ISLAND, FL",
+        "2027": "NAPLES-MARCO ISLAND, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 764750,
+          "2_unit": 979000,
+          "3_unit": 1183400,
+          "4_unit": 1470700,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 770500,
+          "2_unit": 986400,
+          "3_unit": 1192300,
+          "4_unit": 1481750,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      }
+    },
+    {
+      "fips": "12023",
+      "state_fips": "12",
+      "county_fips": "023",
+      "county_name": "Columbia County",
+      "cbsa_code": "29380",
+      "area_name_by_year": {
+        "2026": "LAKE CITY, FL",
+        "2027": "LAKE CITY, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12027",
+      "state_fips": "12",
+      "county_fips": "027",
+      "county_name": "DeSoto County",
+      "cbsa_code": "11580",
+      "area_name_by_year": {
+        "2026": "ARCADIA, FL",
+        "2027": "ARCADIA, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12029",
+      "state_fips": "12",
+      "county_fips": "029",
+      "county_name": "Dixie County",
+      "cbsa_code": "99999",
+      "area_name_by_year": {
+        "2026": "NON-METRO",
+        "2027": "NON-METRO"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12031",
+      "state_fips": "12",
+      "county_fips": "031",
+      "county_name": "Duval County",
+      "cbsa_code": "27260",
+      "area_name_by_year": {
+        "2026": "JACKSONVILLE, FL",
+        "2027": "JACKSONVILLE, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 580750,
+          "2_unit": 743450,
+          "3_unit": 898700,
+          "4_unit": 1116850,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 580750,
+          "2_unit": 743450,
+          "3_unit": 898700,
+          "4_unit": 1116850,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      }
+    },
+    {
+      "fips": "12033",
+      "state_fips": "12",
+      "county_fips": "033",
+      "county_name": "Escambia County",
+      "cbsa_code": "37860",
+      "area_name_by_year": {
+        "2026": "PENSACOLA-FERRY PASS-BRENT, FL",
+        "2027": "PENSACOLA-FERRY PASS-BRENT, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12035",
+      "state_fips": "12",
+      "county_fips": "035",
+      "county_name": "Flagler County",
+      "cbsa_code": "19660",
+      "area_name_by_year": {
+        "2026": "DELTONA-DAYTONA BEACH-ORMOND BEACH, FL",
+        "2027": "DELTONA-DAYTONA BEACH-ORMOND BEACH, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12037",
+      "state_fips": "12",
+      "county_fips": "037",
+      "county_name": "Franklin County",
+      "cbsa_code": "99999",
+      "area_name_by_year": {
+        "2026": "NON-METRO",
+        "2027": "NON-METRO"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12039",
+      "state_fips": "12",
+      "county_fips": "039",
+      "county_name": "Gadsden County",
+      "cbsa_code": "45220",
+      "area_name_by_year": {
+        "2026": "TALLAHASSEE, FL",
+        "2027": "TALLAHASSEE, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12041",
+      "state_fips": "12",
+      "county_fips": "041",
+      "county_name": "Gilchrist County",
+      "cbsa_code": "23540",
+      "area_name_by_year": {
+        "2026": "GAINESVILLE, FL",
+        "2027": "GAINESVILLE, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12043",
+      "state_fips": "12",
+      "county_fips": "043",
+      "county_name": "Glades County",
+      "cbsa_code": "17500",
+      "area_name_by_year": {
+        "2026": "CLEWISTON, FL",
+        "2027": "CLEWISTON, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12045",
+      "state_fips": "12",
+      "county_fips": "045",
+      "county_name": "Gulf County",
+      "cbsa_code": "99999",
+      "area_name_by_year": {
+        "2026": "NON-METRO",
+        "2027": "NON-METRO"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12047",
+      "state_fips": "12",
+      "county_fips": "047",
+      "county_name": "Hamilton County",
+      "cbsa_code": "99999",
+      "area_name_by_year": {
+        "2026": "NON-METRO",
+        "2027": "NON-METRO"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12049",
+      "state_fips": "12",
+      "county_fips": "049",
+      "county_name": "Hardee County",
+      "cbsa_code": "99999",
+      "area_name_by_year": {
+        "2026": "NON-METRO",
+        "2027": "NON-METRO"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12051",
+      "state_fips": "12",
+      "county_fips": "051",
+      "county_name": "Hendry County",
+      "cbsa_code": "17500",
+      "area_name_by_year": {
+        "2026": "CLEWISTON, FL",
+        "2027": "CLEWISTON, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12053",
+      "state_fips": "12",
+      "county_fips": "053",
+      "county_name": "Hernando County",
+      "cbsa_code": "45300",
+      "area_name_by_year": {
+        "2026": "TAMPA-ST. PETERSBURG-CLEARWATER, FL",
+        "2027": "TAMPA-ST. PETERSBURG-CLEARWATER, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12055",
+      "state_fips": "12",
+      "county_fips": "055",
+      "county_name": "Highlands County",
+      "cbsa_code": "42700",
+      "area_name_by_year": {
+        "2026": "SEBRING, FL",
+        "2027": "SEBRING, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12057",
+      "state_fips": "12",
+      "county_fips": "057",
+      "county_name": "Hillsborough County",
+      "cbsa_code": "45300",
+      "area_name_by_year": {
+        "2026": "TAMPA-ST. PETERSBURG-CLEARWATER, FL",
+        "2027": "TAMPA-ST. PETERSBURG-CLEARWATER, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12059",
+      "state_fips": "12",
+      "county_fips": "059",
+      "county_name": "Holmes County",
+      "cbsa_code": "99999",
+      "area_name_by_year": {
+        "2026": "NON-METRO",
+        "2027": "NON-METRO"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12061",
+      "state_fips": "12",
+      "county_fips": "061",
+      "county_name": "Indian River County",
+      "cbsa_code": "42680",
+      "area_name_by_year": {
+        "2026": "SEBASTIAN-VERO BEACH-WEST VERO CORRIDOR, FL",
+        "2027": "SEBASTIAN-VERO BEACH-WEST VERO CORRIDOR, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12063",
+      "state_fips": "12",
+      "county_fips": "063",
+      "county_name": "Jackson County",
+      "cbsa_code": "99999",
+      "area_name_by_year": {
+        "2026": "NON-METRO",
+        "2027": "NON-METRO"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12065",
+      "state_fips": "12",
+      "county_fips": "065",
+      "county_name": "Jefferson County",
+      "cbsa_code": "45220",
+      "area_name_by_year": {
+        "2026": "TALLAHASSEE, FL",
+        "2027": "TALLAHASSEE, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12067",
+      "state_fips": "12",
+      "county_fips": "067",
+      "county_name": "Lafayette County",
+      "cbsa_code": "99999",
+      "area_name_by_year": {
+        "2026": "NON-METRO",
+        "2027": "NON-METRO"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12069",
+      "state_fips": "12",
+      "county_fips": "069",
+      "county_name": "Lake County",
+      "cbsa_code": "36740",
+      "area_name_by_year": {
+        "2026": "ORLANDO-KISSIMMEE-SANFORD, FL",
+        "2027": "ORLANDO-KISSIMMEE-SANFORD, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12071",
+      "state_fips": "12",
+      "county_fips": "071",
+      "county_name": "Lee County",
+      "cbsa_code": "15980",
+      "area_name_by_year": {
+        "2026": "CAPE CORAL-FORT MYERS, FL",
+        "2027": "CAPE CORAL-FORT MYERS, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12073",
+      "state_fips": "12",
+      "county_fips": "073",
+      "county_name": "Leon County",
+      "cbsa_code": "45220",
+      "area_name_by_year": {
+        "2026": "TALLAHASSEE, FL",
+        "2027": "TALLAHASSEE, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12075",
+      "state_fips": "12",
+      "county_fips": "075",
+      "county_name": "Levy County",
+      "cbsa_code": "23540",
+      "area_name_by_year": {
+        "2026": "GAINESVILLE, FL",
+        "2027": "GAINESVILLE, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12077",
+      "state_fips": "12",
+      "county_fips": "077",
+      "county_name": "Liberty County",
+      "cbsa_code": "99999",
+      "area_name_by_year": {
+        "2026": "NON-METRO",
+        "2027": "NON-METRO"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12079",
+      "state_fips": "12",
+      "county_fips": "079",
+      "county_name": "Madison County",
+      "cbsa_code": "99999",
+      "area_name_by_year": {
+        "2026": "NON-METRO",
+        "2027": "NON-METRO"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12081",
+      "state_fips": "12",
+      "county_fips": "081",
+      "county_name": "Manatee County",
+      "cbsa_code": "35840",
+      "area_name_by_year": {
+        "2026": "NORTH PORT-BRADENTON-SARASOTA, FL",
+        "2027": "NORTH PORT-BRADENTON-SARASOTA, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 547400,
+          "2_unit": 700750,
+          "3_unit": 847050,
+          "4_unit": 1052700,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12083",
+      "state_fips": "12",
+      "county_fips": "083",
+      "county_name": "Marion County",
+      "cbsa_code": "36100",
+      "area_name_by_year": {
+        "2026": "OCALA, FL",
+        "2027": "OCALA, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12085",
+      "state_fips": "12",
+      "county_fips": "085",
+      "county_name": "Martin County",
+      "cbsa_code": "38940",
+      "area_name_by_year": {
+        "2026": "PORT ST. LUCIE, FL",
+        "2027": "PORT ST. LUCIE, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 603750,
+          "2_unit": 772900,
+          "3_unit": 934250,
+          "4_unit": 1161050,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 603750,
+          "2_unit": 772900,
+          "3_unit": 934250,
+          "4_unit": 1161050,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      }
+    },
+    {
+      "fips": "12086",
+      "state_fips": "12",
+      "county_fips": "086",
+      "county_name": "Miami-Dade County",
+      "cbsa_code": "33100",
+      "area_name_by_year": {
+        "2026": "MIAMI-FORT LAUDERDALE-WEST PALM BEACH, FL",
+        "2027": "MIAMI-FORT LAUDERDALE-WEST PALM BEACH, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 667000,
+          "2_unit": 853900,
+          "3_unit": 1032150,
+          "4_unit": 1282700,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 672750,
+          "2_unit": 861250,
+          "3_unit": 1041050,
+          "4_unit": 1293750,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      }
+    },
+    {
+      "fips": "12087",
+      "state_fips": "12",
+      "county_fips": "087",
+      "county_name": "Monroe County",
+      "cbsa_code": "28580",
+      "area_name_by_year": {
+        "2026": "KEY WEST-KEY LARGO, FL",
+        "2027": "KEY WEST-KEY LARGO, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 990150,
+          "2_unit": 1267600,
+          "3_unit": 1532200,
+          "4_unit": 1904150,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 990150,
+          "2_unit": 1267600,
+          "3_unit": 1532200,
+          "4_unit": 1904150,
+          "high_cost": true
+        },
+        "high_cost_flag": true
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 1035000,
+          "2_unit": 1325000,
+          "3_unit": 1601600,
+          "4_unit": 1990450,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 1035000,
+          "2_unit": 1325000,
+          "3_unit": 1601600,
+          "4_unit": 1990450,
+          "high_cost": true
+        },
+        "high_cost_flag": true
+      }
+    },
+    {
+      "fips": "12089",
+      "state_fips": "12",
+      "county_fips": "089",
+      "county_name": "Nassau County",
+      "cbsa_code": "27260",
+      "area_name_by_year": {
+        "2026": "JACKSONVILLE, FL",
+        "2027": "JACKSONVILLE, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 580750,
+          "2_unit": 743450,
+          "3_unit": 898700,
+          "4_unit": 1116850,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 580750,
+          "2_unit": 743450,
+          "3_unit": 898700,
+          "4_unit": 1116850,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      }
+    },
+    {
+      "fips": "12091",
+      "state_fips": "12",
+      "county_fips": "091",
+      "county_name": "Okaloosa County",
+      "cbsa_code": "18880",
+      "area_name_by_year": {
+        "2026": "CRESTVIEW-FORT WALTON BEACH-DESTIN, FL",
+        "2027": "CRESTVIEW-FORT WALTON BEACH-DESTIN, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 603750,
+          "2_unit": 772900,
+          "3_unit": 934250,
+          "4_unit": 1161050,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 661250,
+          "2_unit": 846500,
+          "3_unit": 1023250,
+          "4_unit": 1271650,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      }
+    },
+    {
+      "fips": "12093",
+      "state_fips": "12",
+      "county_fips": "093",
+      "county_name": "Okeechobee County",
+      "cbsa_code": "36380",
+      "area_name_by_year": {
+        "2026": "OKEECHOBEE, FL",
+        "2027": "OKEECHOBEE, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12095",
+      "state_fips": "12",
+      "county_fips": "095",
+      "county_name": "Orange County",
+      "cbsa_code": "36740",
+      "area_name_by_year": {
+        "2026": "ORLANDO-KISSIMMEE-SANFORD, FL",
+        "2027": "ORLANDO-KISSIMMEE-SANFORD, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12097",
+      "state_fips": "12",
+      "county_fips": "097",
+      "county_name": "Osceola County",
+      "cbsa_code": "36740",
+      "area_name_by_year": {
+        "2026": "ORLANDO-KISSIMMEE-SANFORD, FL",
+        "2027": "ORLANDO-KISSIMMEE-SANFORD, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12099",
+      "state_fips": "12",
+      "county_fips": "099",
+      "county_name": "Palm Beach County",
+      "cbsa_code": "33100",
+      "area_name_by_year": {
+        "2026": "MIAMI-FORT LAUDERDALE-WEST PALM BEACH, FL",
+        "2027": "MIAMI-FORT LAUDERDALE-WEST PALM BEACH, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 667000,
+          "2_unit": 853900,
+          "3_unit": 1032150,
+          "4_unit": 1282700,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 672750,
+          "2_unit": 861250,
+          "3_unit": 1041050,
+          "4_unit": 1293750,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      }
+    },
+    {
+      "fips": "12101",
+      "state_fips": "12",
+      "county_fips": "101",
+      "county_name": "Pasco County",
+      "cbsa_code": "45300",
+      "area_name_by_year": {
+        "2026": "TAMPA-ST. PETERSBURG-CLEARWATER, FL",
+        "2027": "TAMPA-ST. PETERSBURG-CLEARWATER, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12103",
+      "state_fips": "12",
+      "county_fips": "103",
+      "county_name": "Pinellas County",
+      "cbsa_code": "45300",
+      "area_name_by_year": {
+        "2026": "TAMPA-ST. PETERSBURG-CLEARWATER, FL",
+        "2027": "TAMPA-ST. PETERSBURG-CLEARWATER, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12105",
+      "state_fips": "12",
+      "county_fips": "105",
+      "county_name": "Polk County",
+      "cbsa_code": "29460",
+      "area_name_by_year": {
+        "2026": "LAKELAND-WINTER HAVEN, FL",
+        "2027": "LAKELAND-WINTER HAVEN, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12107",
+      "state_fips": "12",
+      "county_fips": "107",
+      "county_name": "Putnam County",
+      "cbsa_code": "37260",
+      "area_name_by_year": {
+        "2026": "PALATKA, FL",
+        "2027": "PALATKA, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12109",
+      "state_fips": "12",
+      "county_fips": "109",
+      "county_name": "St. Johns County",
+      "cbsa_code": "27260",
+      "area_name_by_year": {
+        "2026": "JACKSONVILLE, FL",
+        "2027": "JACKSONVILLE, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 580750,
+          "2_unit": 743450,
+          "3_unit": 898700,
+          "4_unit": 1116850,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 580750,
+          "2_unit": 743450,
+          "3_unit": 898700,
+          "4_unit": 1116850,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      }
+    },
+    {
+      "fips": "12111",
+      "state_fips": "12",
+      "county_fips": "111",
+      "county_name": "St. Lucie County",
+      "cbsa_code": "38940",
+      "area_name_by_year": {
+        "2026": "PORT ST. LUCIE, FL",
+        "2027": "PORT ST. LUCIE, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 603750,
+          "2_unit": 772900,
+          "3_unit": 934250,
+          "4_unit": 1161050,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 603750,
+          "2_unit": 772900,
+          "3_unit": 934250,
+          "4_unit": 1161050,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      }
+    },
+    {
+      "fips": "12113",
+      "state_fips": "12",
+      "county_fips": "113",
+      "county_name": "Santa Rosa County",
+      "cbsa_code": "37860",
+      "area_name_by_year": {
+        "2026": "PENSACOLA-FERRY PASS-BRENT, FL",
+        "2027": "PENSACOLA-FERRY PASS-BRENT, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12115",
+      "state_fips": "12",
+      "county_fips": "115",
+      "county_name": "Sarasota County",
+      "cbsa_code": "35840",
+      "area_name_by_year": {
+        "2026": "NORTH PORT-BRADENTON-SARASOTA, FL",
+        "2027": "NORTH PORT-BRADENTON-SARASOTA, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 547400,
+          "2_unit": 700750,
+          "3_unit": 847050,
+          "4_unit": 1052700,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12117",
+      "state_fips": "12",
+      "county_fips": "117",
+      "county_name": "Seminole County",
+      "cbsa_code": "36740",
+      "area_name_by_year": {
+        "2026": "ORLANDO-KISSIMMEE-SANFORD, FL",
+        "2027": "ORLANDO-KISSIMMEE-SANFORD, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12119",
+      "state_fips": "12",
+      "county_fips": "119",
+      "county_name": "Sumter County",
+      "cbsa_code": "48680",
+      "area_name_by_year": {
+        "2026": "WILDWOOD-THE VILLAGES, FL",
+        "2027": "WILDWOOD-THE VILLAGES, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12121",
+      "state_fips": "12",
+      "county_fips": "121",
+      "county_name": "Suwannee County",
+      "cbsa_code": "99999",
+      "area_name_by_year": {
+        "2026": "NON-METRO",
+        "2027": "NON-METRO"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12123",
+      "state_fips": "12",
+      "county_fips": "123",
+      "county_name": "Taylor County",
+      "cbsa_code": "99999",
+      "area_name_by_year": {
+        "2026": "NON-METRO",
+        "2027": "NON-METRO"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12125",
+      "state_fips": "12",
+      "county_fips": "125",
+      "county_name": "Union County",
+      "cbsa_code": "99999",
+      "area_name_by_year": {
+        "2026": "NON-METRO",
+        "2027": "NON-METRO"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12127",
+      "state_fips": "12",
+      "county_fips": "127",
+      "county_name": "Volusia County",
+      "cbsa_code": "19660",
+      "area_name_by_year": {
+        "2026": "DELTONA-DAYTONA BEACH-ORMOND BEACH, FL",
+        "2027": "DELTONA-DAYTONA BEACH-ORMOND BEACH, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12129",
+      "state_fips": "12",
+      "county_fips": "129",
+      "county_name": "Wakulla County",
+      "cbsa_code": "45220",
+      "area_name_by_year": {
+        "2026": "TALLAHASSEE, FL",
+        "2027": "TALLAHASSEE, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    },
+    {
+      "fips": "12131",
+      "state_fips": "12",
+      "county_fips": "131",
+      "county_name": "Walton County",
+      "cbsa_code": "18880",
+      "area_name_by_year": {
+        "2026": "CRESTVIEW-FORT WALTON BEACH-DESTIN, FL",
+        "2027": "CRESTVIEW-FORT WALTON BEACH-DESTIN, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 603750,
+          "2_unit": 772900,
+          "3_unit": 934250,
+          "4_unit": 1161050,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 661250,
+          "2_unit": 846500,
+          "3_unit": 1023250,
+          "4_unit": 1271650,
+          "limit_type": "H",
+          "high_cost": true
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": true
+      }
+    },
+    {
+      "fips": "12133",
+      "state_fips": "12",
+      "county_fips": "133",
+      "county_name": "Washington County",
+      "cbsa_code": "37460",
+      "area_name_by_year": {
+        "2026": "PANAMA CITY-PANAMA CITY BEACH, FL",
+        "2027": "PANAMA CITY-PANAMA CITY BEACH, FL"
+      },
+      "2026": {
+        "fha": {
+          "1_unit": 541287,
+          "2_unit": 693050,
+          "3_unit": 837700,
+          "4_unit": 1041125,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 832750,
+          "2_unit": 1066250,
+          "3_unit": 1288800,
+          "4_unit": 1601750,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      },
+      "2027": {
+        "fha": {
+          "1_unit": 556010,
+          "2_unit": 711900,
+          "3_unit": 860525,
+          "4_unit": 1069475,
+          "limit_type": "S",
+          "high_cost": false
+        },
+        "fhfa_conforming": {
+          "1_unit": 855400,
+          "2_unit": 1095250,
+          "3_unit": 1323900,
+          "4_unit": 1645350,
+          "high_cost": false
+        },
+        "high_cost_flag": false
+      }
+    }
+  ]
+}
